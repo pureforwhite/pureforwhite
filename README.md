@@ -1,10 +1,21 @@
-- 👋 Hi, I’m @pureforwhite
-- 👀 I’m interested in coding
-- 🌱 I’m currently learning Physics, Python, HTML, CSS, SQL, PHP
-- 💞️ I’m looking to collaborate on online business
-- 📫 How to reach me: Email
+# Hi, I'm Jaden Kenneth Yip
 
-<!---
-pureforwhite/pureforwhite is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I'm interested in coding and build projects while learning physics and software development.
+
+## Currently learning
+
+Physics, Python, HTML, CSS, SQL and PHP
+
+## Selected projects
+
+[AudioVisualizer](https://github.com/pureforwhite/AudioVisualizer) — a Python audio visualizer.
+
+[pygame-timer](https://github.com/pureforwhite/pygame-timer) — a timer built with Pygame.
+
+[Math-Game-Challenge](https://github.com/pureforwhite/Math-Game-Challenge) — a Python math game challenge.
+
+## Collaboration and contact
+
+I'm interested in collaborating on online business projects.
+
+[Website](https://www.puresystems.studio) · [Email](mailto:puresystems@proton.me)
